@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" width="128" alt="xcp-ng-bootstrap icon">
+</p>
+
 # xcp-ng-bootstrap
 
 Cloud-init configuration that bootstraps a fresh Debian VM on XCP-NG with the
